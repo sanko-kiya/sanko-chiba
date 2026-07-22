@@ -5,28 +5,32 @@
     <meta name="viewport" content="width=q, initial-scale=1.0">
     <title>Document</title>
     <style>
-        .box {
+        .box1, .box2, .box3 {
             width: 100px;
             height: 100px;
             background-color: lightblue;
             margin: 10px;
         }
-        .red {
+        .red {  
             background-color: red;
         }
+        .move {
+            position: relative;
+            animation: move 2s forwards;
+        }
+        @keyframes move {
+            from { left: 0; }
+            to { left: 100px; }
+        }
+        .none {
+            display: none;
+        }   
     </style>
 </head>
 <body>
-    <div class="box"></div>
-    <div class="box"></div>
-    <div class="box"></div>
-    <div class="box"></div>
-    <div class="box"></div>
-    <div class="box"></div>
-    <div class="box"></div>
-    <div class="box"></div>
-    <div class="box"></div>
-    <div class="box"></div>
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
     <script src="script.js"></script>
 </body>
 </html>
