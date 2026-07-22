@@ -13,3 +13,10 @@ box2.addEventListener('click', () => {
 box3.addEventListener('click', () => {
     box3.classList.add('none');
 });
+
+const boxes = document.querySelectorAll('.box');
+for (let i = 0; i < boxes.length; i++) {
+    boxes[i].addEventListener('click', () => {
+        boxes[i].classList.toggle('active');
+    });
+};

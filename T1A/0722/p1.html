@@ -24,6 +24,21 @@
         }
         .none {
             display: none;
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(255, 171, 143);
+            margin: 10px;
+        }
+        #boxes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+        #boxes .active {
+            background-color: rgb(255, 47, 92);
         }   
     </style>
 </head>
@@ -31,6 +46,18 @@
     <div class="box1"></div>
     <div class="box2"></div>
     <div class="box3"></div>
+    <div id="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
